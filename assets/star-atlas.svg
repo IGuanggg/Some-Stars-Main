@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title description">
 <title id="title">IGuanggg Star Atlas</title>
-<desc id="description">200 starred repositories grouped across 16 languages</desc>
+<desc id="description">201 starred repositories grouped across 16 languages</desc>
 <style>
   .title { fill: #f0f6fc; font: 700 46px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: -1.5px; }
   .subtitle { fill: #8b949e; font: 400 18px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
@@ -14,19 +14,19 @@
 <text x="72" y="105" class="title">STAR ATLAS</text>
 <text x="72" y="143" class="subtitle">A living shelf of open-source tools, ideas, and experiments.</text>
 <g transform="translate(72 205)">
-  <text class="metric">200</text>
+  <text class="metric">201</text>
   <text y="25" class="metric-label">STARRED REPOS</text>
 </g>
 <g transform="translate(245 205)">
   <text class="metric">16</text>
   <text y="25" class="metric-label">LANGUAGES</text>
 </g>
-<text x="72" y="310" class="subtitle">Synced 2026-12-18, 04:33 Asia/Shanghai</text>
+<text x="72" y="310" class="subtitle">Synced 2026-12-19, 04:30 Asia/Shanghai</text>
 <text x="650" y="58" class="metric-label">TOP LANGUAGES</text>
 <g transform="translate(650 88)">
   <rect width="12" height="12" rx="4" fill="#58a6ff"/>
   <text x="24" y="11" class="label">Python</text>
-  <text x="215" y="11" text-anchor="end" class="value">63</text>
+  <text x="215" y="11" text-anchor="end" class="value">64</text>
 </g><g transform="translate(895 88)">
   <rect width="12" height="12" rx="4" fill="#2f81f7"/>
   <text x="24" y="11" class="label">TypeScript</text>
@@ -56,5 +56,5 @@
   <text x="24" y="11" class="label">HTML</text>
   <text x="215" y="11" text-anchor="end" class="value">6</text>
 </g>
-<rect x="650.00" y="303" width="160.05" height="18" rx="9" fill="#58a6ff"/><rect x="810.05" y="303" width="88.92" height="18" rx="9" fill="#2f81f7"/><rect x="898.97" y="303" width="63.51" height="18" rx="9" fill="#1f6feb"/><rect x="962.49" y="303" width="45.73" height="18" rx="9" fill="#1158c7"/><rect x="1008.22" y="303" width="40.65" height="18" rx="9" fill="#79c0ff"/><rect x="1048.86" y="303" width="30.49" height="18" rx="9" fill="#388bfd"/><rect x="1079.35" y="303" width="25.41" height="18" rx="9" fill="#0d419d"/><rect x="1104.76" y="303" width="15.24" height="18" rx="9" fill="#a5d6ff"/>
+<rect x="650.00" y="303" width="161.72" height="18" rx="9" fill="#58a6ff"/><rect x="811.72" y="303" width="88.44" height="18" rx="9" fill="#2f81f7"/><rect x="900.16" y="303" width="63.17" height="18" rx="9" fill="#1f6feb"/><rect x="963.33" y="303" width="45.48" height="18" rx="9" fill="#1158c7"/><rect x="1008.82" y="303" width="40.43" height="18" rx="9" fill="#79c0ff"/><rect x="1049.25" y="303" width="30.32" height="18" rx="9" fill="#388bfd"/><rect x="1079.57" y="303" width="25.27" height="18" rx="9" fill="#0d419d"/><rect x="1104.84" y="303" width="15.16" height="18" rx="9" fill="#a5d6ff"/>
 </svg>
